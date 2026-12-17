@@ -1,0 +1,8 @@
+{
+  "name": "Zad Academy for Student Services — أكاديمية زاد للخدمات الطلابية",
+  "description": "All-in-one bilingual academic support, tutoring, problem-solving, engineering, data analysis, programming, translation, design, and AI video studio serving High School, Undergraduate, and Postgraduate students.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

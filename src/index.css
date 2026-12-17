@@ -1,0 +1,66 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ink-navy: #0D1321;
+  --color-ink-navy-soft: #141C2F;
+  --color-royal-cobalt: #1B36F4;
+  --color-royal-cobalt-hover: #142BD0;
+  --color-electric-amber: #FFB800;
+  --color-electric-amber-hover: #E5A600;
+  --color-slate-surface: #F6F8FC;
+
+  --font-arabic: "Cairo", system-ui, -apple-system, sans-serif;
+  --font-latin: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-arabic);
+    color: #0D1321;
+    background-color: #F6F8FC;
+  }
+
+  html[lang="en"] {
+    font-family: var(--font-latin);
+  }
+
+  html[lang="ar"] {
+    font-family: var(--font-arabic);
+  }
+
+  h1,
+  h2,
+  h3 {
+    text-wrap: balance;
+  }
+
+  button:not(:disabled),
+  a[href] {
+    cursor: pointer;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.protected-surface {
+  -webkit-user-select: none;
+  user-select: none;
+  -webkit-touch-callout: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
